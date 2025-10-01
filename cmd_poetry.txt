@@ -1,0 +1,2 @@
+Invoke-Expression (poetry env activate)
+eval $(poetry env activate)
